@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngopisyari - Ngobrol Perkara Ilmu Syar'i</title>
+    <meta name="description" content="Ruang diskusi dan pembelajaran ilmu syar'i yang santai, ringan, dan bermakna untuk pemuda Islam">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Geist', sans-serif;
+        }
+        
+        :root {
+            --primary: #6B9B8A;
+            --secondary: #9CAF9E;
+            --accent: #E8F0ED;
+            --dark: #1a1a1a;
+            --light: #FAFAFA;
+        }
+        
+        .gradient-primary {
+            background: linear-gradient(135deg, #6B9B8A 0%, #5A8A79 100%);
+        }
+        
+        .gradient-accent {
+            background: linear-gradient(135deg, #A8BBA5 0%, #8FA598 100%);
+        }
+        
+        .glow-effect {
+            box-shadow: 0 0 40px rgba(107, 155, 138, 0.15);
+        }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .slide-in-up {
+            animation: slideInUp 0.8s ease-out forwards;
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        * {
+            font-family: 'Geist', sans-serif;
+        }
+        
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+        }
+        
+        .icon-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #6B9B8A 0%, #4A7A69 100%);
+        }
+        
+        .shine-effect {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .shine-effect::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .shine-effect:hover::before {
+            left: 100%;
+        }
+        * {
+            font-family: 'Geist', sans-serif;
+        }
+        
+        .gradient-bg-1 {
+            background: linear-gradient(135deg, #6B9B8A 0%, #5A8A79 100%);
+        }
+        
+        .gradient-bg-2 {
+            background: linear-gradient(135deg, #8FA598 0%, #7A8F85 100%);
+        }
+        
+        .gradient-bg-3 {
+            background: linear-gradient(135deg, #A8BBA5 0%, #8FA598 100%);
+        }
+        
+        .gradient-bg-4 {
+            background: linear-gradient(135deg, #5A8A79 0%, #4A7A69 100%);
+        }
+    </style>
+</head>
+<body class="bg-[#FAFAFA] text-[#1a1a1a]">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/80 backdrop-blur-md z-50 border-b border-[#E8F0ED]">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold gradient-primary bg-clip-text text-transparent">Ngopisyari</div>
+            <div class="hidden md:flex gap-8">
+                <a href="#about" class="text-sm text-gray-600 hover:text-[#6B9B8A] transition">Tentang</a>
+                <a href="#programs" class="text-sm text-gray-600 hover:text-[#6B9B8A] transition">Program</a>
+                <a href="#join" class="text-sm text-gray-600 hover:text-[#6B9B8A] transition">Bergabung</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen relative overflow-hidden pt-32 pb-20 flex items-center">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 bg-gradient-to-br from-[#6B9B8A] via-[#5A8A79] to-[#4A7A69]"></div>
+        
+       
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="geometric" x="0" y="0" width="120" height="120" patternUnits="userSpaceOnUse">
+                        <circle cx="60" cy="60" r="30" fill="none" stroke="white" stroke-width="1.5"/>
+                        <path d="M 30 60 L 90 60 M 60 30 L 60 90" stroke="white" stroke-width="1"/>
+                        <circle cx="60" cy="60" r="15" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#geometric)"/>
+            </svg>
+        </div>
+
+        <!--float element  -->
+        <div class="absolute top-20 right-10 w-32 h-32 opacity-20 float-animation">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="50,10 90,35 90,75 50,90 10,75 10,35" fill="none" stroke="white" stroke-width="2"/>
+                <circle cx="50" cy="50" r="20" fill="white" opacity="0.3"/>
+            </svg>
+        </div>
+        <div class="absolute bottom-32 left-10 w-24 h-24 opacity-20 float-animation" style="animation-delay: -2s;">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="20" width="60" height="60" fill="none" stroke="white" stroke-width="2" transform="rotate(45 50 50)"/>
+            </svg>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 w-full relative z-10">
+            <div class="max-w-4xl mx-auto text-center space-y-8">
+                <div class="inline-block slide-in-up">
+                    <span class="text-xs sm:text-sm font-semibold text-white bg-white/20 backdrop-blur px-4 sm:px-5 py-2.5 rounded-full inline-flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                        Komunitas Pemuda Islam
+                    </span>
+                </div>
+                
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight text-white slide-in-up">
+                    Ngobrol Perkara<br/><span class="text-white/90">Ilmu Syar'i</span>
+                </h1>
+                
+                <p class="text-lg sm:text-xl text-white/90 leading-relaxed max-w-2xl mx-auto slide-in-up">
+                    Ruang diskusi santai, ringan, dan bermakna untuk pemuda Muslim yang ingin memperdalam ilmu syar'i sambil menikmati secangkir kopi hangat
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center pt-6 slide-in-up">
+                    <button class="bg-white text-[#6B9B8A] px-8 py-4 rounded-xl font-semibold hover:shadow-2xl transition transform hover:-translate-y-1 hover:scale-105 flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                        Bergabung Sekarang
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white/10 transition backdrop-blur flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Pelajari Lebih Lanjut
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-sm font-semibold text-[#6B9B8A] bg-[#E8F0ED] px-5 py-2.5 rounded-full inline-block mb-4 tracking-wide">TENTANG KAMI</span>
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-[#6B9B8A] to-[#4A7A69] bg-clip-text text-transparent">Kenapa Ngopisyari?</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">Kami percaya bahwa pembelajaran ilmu syar'i harus menyenangkan, relevan, dan dilakukan dalam komunitas yang saling mendukung untuk mencapai kebaikan bersama</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Card 1: Fokus & Terarah -->
+                <div class="card-hover shine-effect group p-8 rounded-2xl bg-gradient-to-br from-white to-[#F8FBF9] border-2 border-[#E8F0ED] hover:border-[#6B9B8A] hover:shadow-2xl">
+                    <div class="w-16 h-16 mb-6 gradient-bg rounded-2xl flex items-center justify-center icon-float group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800 group-hover:text-[#6B9B8A] transition-colors">Fokus & Terarah</h3>
+                    <p class="text-gray-600 leading-relaxed">Diskusi yang terstruktur dengan tema-tema relevan untuk kehidupan sehari-hari, memastikan setiap pertemuan memberikan nilai yang bermakna</p>
+                </div>
+
+                <!-- Card 2: Pertumbuhan Rohani -->
+                <div class="card-hover shine-effect group p-8 rounded-2xl bg-gradient-to-br from-white to-[#F8FBF9] border-2 border-[#E8F0ED] hover:border-[#6B9B8A] hover:shadow-2xl">
+                    <div class="w-16 h-16 mb-6 gradient-bg rounded-2xl flex items-center justify-center icon-float group-hover:scale-110 transition-transform duration-300" style="animation-delay: -1s;">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800 group-hover:text-[#6B9B8A] transition-colors">Pertumbuhan Rohani</h3>
+                    <p class="text-gray-600 leading-relaxed">Mendukung setiap anggota untuk berkembang dalam pemahaman dan praktik agama melalui pendampingan yang konsisten dan berkelanjutan</p>
+                </div>
+
+                <!-- Card 3: Persaudaraan Sejati -->
+                <div class="card-hover shine-effect group p-8 rounded-2xl bg-gradient-to-br from-white to-[#F8FBF9] border-2 border-[#E8F0ED] hover:border-[#6B9B8A] hover:shadow-2xl">
+                    <div class="w-16 h-16 mb-6 gradient-bg rounded-2xl flex items-center justify-center icon-float group-hover:scale-110 transition-transform duration-300" style="animation-delay: -2s;">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800 group-hover:text-[#6B9B8A] transition-colors">Persaudaraan Sejati</h3>
+                    <p class="text-gray-600 leading-relaxed">Komunitas yang inklusif, saling menghormati, dan saling menolong dalam membangun karakter Muslim yang lebih baik</p>
+                </div>
+            </div>
+
+           <!-- Stats Section -->
+            <div class="bg-gradient-to-r from-[#6B9B8A] to-[#5A8A79] rounded-2xl p-6 md:p-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center text-white">
+                        <div class="text-3xl md:text-4xl font-bold mb-1">15+</div>
+                        <div class="text-sm text-white/80">Anggota</div>
+                    </div>
+                    <div class="text-center text-white">
+                        <div class="text-3xl md:text-4xl font-bold mb-1">10+</div>
+                        <div class="text-sm text-white/80">Kajian</div>
+                    </div>
+                    <div class="text-center text-white">
+                        <div class="text-3xl md:text-4xl font-bold mb-1">2+</div>
+                        <div class="text-sm text-white/80">Mentor</div>
+                    </div>
+                    <div class="text-center text-white">
+                        <div class="text-3xl md:text-4xl font-bold mb-1">98%</div>
+                        <div class="text-sm text-white/80">Kepuasan</div>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-sm font-semibold text-[#6B9B8A] bg-[#E8F0ED] px-5 py-2.5 rounded-full inline-block mb-4 tracking-wide">PROGRAM KAMI</span>
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-[#6B9B8A] to-[#4A7A69] bg-clip-text text-transparent">Apa yang Kami Tawarkan</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Berbagai program yang dirancang untuk mendukung perjalanan spiritual dan intelektual Anda</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1: Halaqah Mingguan -->
+                <div class="group p-8 rounded-2xl bg-white border-2 border-[#E8F0ED] hover:border-[#6B9B8A] hover:shadow-2xl cursor-pointer">
+                    <div class="w-16 h-16 mb-6 gradient-bg-1 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800 group-hover:text-[#6B9B8A]">Halaqah Mingguan</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">Diskusi mendalam tentang berbagai topik ilmu syar'i dengan metode interaktif</p>
+                    <div class="flex items-center text-[#6B9B8A] text-sm font-semibold opacity-0 group-hover:opacity-100">
+                        Pelajari Lebih Lanjut
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Card 2: Kajian Khusus -->
+                <div class="group p-8 rounded-2xl bg-white border-2 border-[#E8F0ED] hover:border-[#6B9B8A] hover:shadow-2xl cursor-pointer">
+                    <div class="w-16 h-16 mb-6 gradient-bg-2 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800 group-hover:text-[#6B9B8A]">Kajian Khusus</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">Undangan pembicara ahli untuk topik-topik spesifik dan mendalam</p>
+                    <div class="flex items-center text-[#6B9B8A] text-sm font-semibold opacity-0 group-hover:opacity-100">
+                        Pelajari Lebih Lanjut
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Card 3: Kelompok Belajar -->
+                <div class="group p-8 rounded-2xl bg-white border-2 border-[#E8F0ED] hover:border-[#6B9B8A] hover:shadow-2xl cursor-pointer">
+                    <div class="w-16 h-16 mb-6 gradient-bg-3 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800 group-hover:text-[#6B9B8A]">Kelompok Belajar</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">Komunitas kecil untuk pembelajaran lebih intim dan personal</p>
+                    <div class="flex items-center text-[#6B9B8A] text-sm font-semibold opacity-0 group-hover:opacity-100">
+                        Pelajari Lebih Lanjut
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Card 4: Komunitas Online -->
+                <div class="group p-8 rounded-2xl bg-white border-2 border-[#E8F0ED] hover:border-[#6B9B8A] hover:shadow-2xl cursor-pointer">
+                    <div class="w-16 h-16 mb-6 gradient-bg-4 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-gray-800 group-hover:text-[#6B9B8A]">Komunitas Online</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">Forum diskusi dan berbagi konten berkualitas secara digital</p>
+                    <div class="flex items-center text-[#6B9B8A] text-sm font-semibold opacity-0 group-hover:opacity-100">
+                        Pelajari Lebih Lanjut
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Dakwah Section -->
+    <section class="py-20 bg-gradient-to-br from-[#6B9B8A] via-[#5A8A79] to-[#4A7A69] relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 relative z-10">
+            <!-- Quote Icon -->
+            <div class="flex justify-center mb-8">
+                <div class="w-20 h-20 bg-white/10 backdrop-blur rounded-2xl flex items-center justify-center">
+                    <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="text-center text-white space-y-8">
+                <!-- Hadits/Quote -->
+                <div class="space-y-4">
+                    <p class="text-2xl md:text-3xl lg:text-4xl font-bold leading-relaxed">
+                        "Barangsiapa menunjuki kepada kebaikan,<br/>maka baginya pahala seperti pahala orang yang mengerjakannya"
+                    </p>
+                    <p class="text-lg opacity-90 font-medium">
+                        (HR. Muslim)
+                    </p>
+                </div>
+
+                <!-- Divider -->
+                <div class="flex items-center justify-center gap-4 py-4">
+                    <div class="h-px w-16 bg-white/30"></div>
+                    <div class="w-2 h-2 bg-white/50 rounded-full"></div>
+                    <div class="h-px w-16 bg-white/30"></div>
+                </div>
+
+                <!-- Motivational Message -->
+                <div class="max-w-3xl mx-auto space-y-6">
+                    <p class="text-lg md:text-xl leading-relaxed opacity-95">
+                        Setiap ilmu yang kita bagikan, setiap diskusi yang kita adakan, dan setiap hati yang tersentuh oleh kebaikan adalah amal jariyah yang terus mengalir pahalanya. Mari bersama-sama menjadi cahaya bagi sesama.
+                    </p>
+                    
+                    <p class="text-base md:text-lg leading-relaxed opacity-90">
+                        Ngopi syar'i berdiri atas semangat saling mengingatkan dalam kebenaran dan kesabaran. Jadilah bagian dari perjalanan mulia ini, karena sesungguhnya Allah bersama orang-orang yang berbuat baik.
+                    </p>
+                </div>
+
+                <!-- Bottom Quote -->
+                <div class="pt-8">
+                    <div class="inline-block px-8 py-4 bg-white/10 backdrop-blur rounded-2xl border border-white/20">
+                        <p class="text-sm md:text-base font-medium">
+                            "Saling mengingatkan dalam kebaikan adalah bentuk kasih sayang tertinggi"
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Stats/Impact -->
+                <div class="grid grid-cols-3 gap-6 pt-12 max-w-2xl mx-auto">
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white/10 backdrop-blur rounded-xl flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
+                            </svg>
+                        </div>
+                        <div class="text-sm opacity-80">Pahala Jariyah</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white/10 backdrop-blur rounded-xl flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <div class="text-sm opacity-80">Berdakwah Bersama</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 mx-auto mb-3 bg-white/10 backdrop-blur rounded-xl flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <div class="text-sm opacity-80">Ukhuwah Islamiyah</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1a1a] text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Ngopisyari</h3>
+                    <p class="text-gray-400 text-sm">Ruang diskusi ilmu syar'i untuk pemuda Muslim yang ingin tumbuh bersama</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Navigasi</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition">Tentang</a></li>
+                        <li><a href="#programs" class="hover:text-white transition">Program</a></li>
+                        <li><a href="#join" class="hover:text-white transition">Bergabung</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Sosial Media</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="https://www.instagram.com/ngopisyari/" class="hover:text-white transition">Instagram</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Kontak</h4>
+                    <p class="text-sm text-gray-400">Email: ngopisyari@gmail.com</p>
+                    
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8">
+                <p class="text-center text-gray-400 text-sm">© 2025 Ngopisyari. Semua hak dilindungi. Bersama membangun ummah yang lebih baik.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
